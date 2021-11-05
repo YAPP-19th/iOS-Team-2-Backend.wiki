@@ -1,7 +1,7 @@
 # Conventions of iOS team2
 
 ### Layer Rule
-- 미정
+- {domain name} / {controller/dto/request|response}|{service}|{repository}|{entity}
 
 ### commit rule
 - https://www.conventionalcommits.org/ko/v1.0.0/
