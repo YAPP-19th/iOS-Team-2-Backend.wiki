@@ -3,6 +3,9 @@
 ## Convetion
 - [Convention](./convention)
 
+## ERD
+- [ERD (11.6 수정)](./ERD)
+
 ## Today Review
 - [2021.10.30](./2021.10.30)
 - [2021.11.05](./2021.11.05)
