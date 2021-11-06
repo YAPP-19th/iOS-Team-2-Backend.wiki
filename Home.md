@@ -4,7 +4,7 @@
 - [Convention](./convention)
 
 ## ERD
-- [ERD (11.6 수정1)](./ERD1)
+- [ERD (11.6 수정1)](./ERD)
 - [ERD (11.6 수정2)](./ERD2)
 
 ## Today Review
