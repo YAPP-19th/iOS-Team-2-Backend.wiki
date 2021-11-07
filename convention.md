@@ -1,7 +1,13 @@
 # Conventions of iOS team2
 
 ### Layer Rule
-- {domain name} / {controller/dto/request|response}|{service}|{repository}|{entity}
+- {domain name}
+  - {controller}
+  - {service}
+  - {repository}
+  - {entity}
+  - {dto}
+      - {request | response}
 
 ### commit rule
 - https://www.conventionalcommits.org/ko/v1.0.0/
@@ -21,6 +27,7 @@
 - main
   + dev
     + feature/#{이슈번호}-{간단한기능명}
+  + hotfix/#{이슈번호}
 
 ### Dto Validation
-- 정규표현식을 이용한 Pattern matching이 기본임
+- https://jyami.tistory.com/55
