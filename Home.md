@@ -5,6 +5,7 @@
 
 ## database
 - [schema.sql](./schema.sql)
+- [data.sql](./data.sql)
 
 
 ## ERD
