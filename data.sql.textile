@@ -2,4 +2,16 @@
 
 
 INSERT INTO member(member_id, created_date, last_modified_date, member_nick_name, team_member_id)
-VALUE (1, '1998-12-31 23:59:59', '1998-12-31 23:59:59', 'nickName1', null);
+VALUE (1, '1998-12-31 23:59:59', '1999-12-31 23:59:59', 'nickName1', null);
+
+INSERT INTO member(member_id, created_date, last_modified_date, member_nick_name, team_member_id)
+VALUE (2, '2000-12-31 23:59:59', '2001-12-31 23:59:59', 'nickName2', null);
+
+INSERT INTO member(member_id, created_date, last_modified_date, member_nick_name, team_member_id)
+VALUE (3, '2002-12-31 23:59:59', '2003-12-31 23:59:59', 'nickName3', null);
+
+INSERT INTO member(member_id, created_date, last_modified_date, member_nick_name, team_member_id)
+VALUE (4, '2004-12-31 23:59:59', '2005-12-31 23:59:59', 'nickName4', null);
+
+INSERT INTO member(member_id, created_date, last_modified_date, member_nick_name, team_member_id)
+VALUE (5, '2006-12-31 23:59:59', '2007-12-31 23:59:59', 'nickName5', null);
