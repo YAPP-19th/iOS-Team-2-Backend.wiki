@@ -1,4 +1,5 @@
 #임시 member 생성 
 
-INSERT INTO member
-VALUE (1, '1998-12-31 23:59:59', '1998-12-31 23:59:59', 'nickName1', null)
+
+INSERT INTO member(member_id, created_date, last_modified_date, member_nick_name, team_member_id)
+VALUE (1, '1998-12-31 23:59:59', '1998-12-31 23:59:59', 'nickName1', null);
