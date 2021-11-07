@@ -1,0 +1,4 @@
+#임시 member 생성 
+
+INSERT INTO member
+VALUE (1, 'nickName1', null)
