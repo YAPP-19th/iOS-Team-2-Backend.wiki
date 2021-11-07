@@ -1,4 +1,4 @@
-#임시 member 생성 
+#임시 member 생성 (아직 member 테이블 스키마 확정 전임: Post 삽입 테스트용)
 
 
 INSERT INTO member(member_id, created_date, last_modified_date, member_nick_name, team_member_id)
