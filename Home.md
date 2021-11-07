@@ -1,12 +1,15 @@
 # Welcome to the iOS-Team-2-Backend wiki!
 
+## API document
+- 로컬환경 : localhost:8080/swagger-ui/index.html#/
+- 배포환경 : 3.37.75.75:8080/swagger-ui/index.html#/
+
 ## Convetion
 - [Convention](./convention)
 
 ## database
 - [schema.sql](./schema.sql)
 - [data.sql](./data.sql)
-
 
 ## ERD
 - [ERD (11.6 수정1)](./ERD)
