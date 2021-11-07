@@ -1,4 +1,4 @@
 #임시 member 생성 
 
 INSERT INTO member
-VALUE (1, 'nickName1', null)
+VALUE (1, '1998-12-31 23:59:59', '1998-12-31 23:59:59', 'nickName1', null)
