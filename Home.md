@@ -5,7 +5,7 @@
 - [배포환경(미완)](http://3.37.75.75:8080/swagger-ui/index.html#/)
 
 ## Value Code
-- [Position/Skill Code](./position and skill)
+- [Position/Skill Code](./position_and_skill)
 
 ## Convetion
 - [Convention](./convention)
