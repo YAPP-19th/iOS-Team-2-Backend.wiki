@@ -66,4 +66,12 @@
 |포토샵|36|DESIGNER_PHOTOSHOP|
 |일러스트레이터|37|DESIGNER_ILLUSTRATOR|
 
+- position과 skill은 항상 쌍입니다.
 
+- 예) iOS 개발 포지션의 Swift 스킬을 사용하는 사람
+```
+{
+    "positionCode": 5,
+    "skillCode": 5
+}
+```
