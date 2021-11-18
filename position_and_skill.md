@@ -68,10 +68,4 @@
 
 - position과 skill은 항상 쌍입니다.
 
-- 예) iOS 개발 포지션의 Swift 스킬을 사용하는 사람
-```
-{
-    "positionCode": 5,
-    "skillCode": 5
-}
-```
+
