@@ -1,8 +1,7 @@
-## 수정반영: 2021.11.19 19:47
+## 수정반영: 2021.11.23 16:42
 
 ## 임시 데이터 -> memberId : 100 / postId : 11 ~ 26 / recruiting_position_id : 1000 ~ 1032
 
-## member 더미 데이터
 
 INSERT INTO member(
                    member_id,
@@ -37,153 +36,154 @@ VALUE (
 
 #### post 더미 데이터
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (11, '2000-05-31 23:59:59', '2000-05-31 23:59:59', '팀원 모집 합니다 모집해요', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/eximage2.png', 3, 0, '서울시 강남구', '2021-11-11 23:59:59', '제목입니다!!!', 50, 100, 0);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (12, '2000-05-31 23:59:59', '2000-05-31 23:59:59', '팀원 모집 합니다 모집해요22', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 4, 0, '서울시 도봉구', '2021-11-11 23:59:59', '제목입니다!!!22222', 150, 100, 2);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (13, '2000-05-31 23:59:59', '2000-05-31 23:59:59', '팀원 모집 합니다 모집해요33', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/eximage1.png', 5, 1, '성남시', '2021-11-11 23:59:59', '제목입니다!!!333', 153, 100, 4);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (14, '2001-05-31 23:59:59', '2001-05-31 23:59:59', '팀원 모집 합니다 모집해요44', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/eximage1.png', 6, 1, '제주도', '2021-11-11 23:59:59', '제목입니다!!!333', 189, 100, 8);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (15, '2002-05-31 23:59:59', '2002-05-31 23:59:59', '팀원 모집 합니다 모집한디디ㅏ', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 7, 1, '수원시 영통구 원천동', '2021-11-11 23:59:59', '제목씁니다 팀원 모집 ㅇㅋ?', 987123, 100, 0);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (16, '2002-05-31 23:59:59', '2002-05-31 23:59:59', '팀원 모집 합니다 모집한디디ㅏ', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 8, 1, '수원시 영통구 원천3동', '2021-11-11 23:59:59', '제목씁니다 팀원 모집 ㅇㅋ?', 98, 100, 2);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (17, '2002-05-31 23:59:59', '2002-05-31 23:59:59', '팀원 모집 합니다 모집한디디ㅏ', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 9, 1, '용인시 수지구', '2021-11-11 23:59:59', '제목씁니다 팀원 모집 ㅇㅋ?', 9845, 100, 4);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (18, '2002-05-31 23:59:59', '2002-05-31 23:59:59', '팀원 모집 합니다 모집한디디ㅏ', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 10, 2, '용인시 수지구 죽전동', '2021-11-11 23:59:59', '제목씁니다 팀원 모집 ㅇㅋ?', 12, 100, 8);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (19, '2000-05-31 23:59:59', '2000-05-31 23:59:59', '팀원 모집 합니다 모집해요', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/eximage2.png', 3, 0, '서울시 강남구', '2021-11-11 23:59:59', '제목입니다!!!', 50, 100, 0);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (20, '2000-05-31 23:59:59', '2000-05-31 23:59:59', '팀원 모집 합니다 모집해요22', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 4, 0, '서울시 도봉구', '2021-11-11 23:59:59', '제목입니다!!!22222', 150, 100, 2);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (21, '2000-05-31 23:59:59', '2000-05-31 23:59:59', '팀원 모집 합니다 모집해요33', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/eximage1.png', 5, 3, '성남시', '2021-11-11 23:59:59', '제목입니다!!!333', 153, 100, 4);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (22, '2001-05-31 23:59:59', '2001-05-31 23:59:59', '팀원 모집 합니다 모집해요44', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/eximage1.png', 6, 3, '제주도', '2021-11-11 23:59:59', '제목입니다!!!333', 189, 100, 8);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (23, '2002-05-31 23:59:59', '2002-05-31 23:59:59', '팀원 모집 합니다 모집한디디ㅏ', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 7, 2, '수원시 영통구 원천동', '2021-11-11 23:59:59', '제목씁니다 팀원 모집 ㅇㅋ?', 987123, 100, 0);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (24, '2002-05-31 23:59:59', '2002-05-31 23:59:59', '팀원 모집 합니다 모집한디디ㅏ', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 8, 2, '수원시 영통구 원천3동', '2021-11-11 23:59:59', '제목씁니다 팀원 모집 ㅇㅋ?', 98, 100, 2);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (25, '2002-05-31 23:59:59', '2002-05-31 23:59:59', '팀원 모집 합니다 모집한디디ㅏ', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 9, 1, '용인시 수지구', '2021-11-11 23:59:59', '제목씁니다 팀원 모집 ㅇㅋ?', 9845, 100, 4);
 
-INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
+INSERT INTO post(post_id, created_date, last_modified_date, post_description, post_end_date, post_image_urls, post_category, post_status_code, post_region, post_start_date, post_title, post_view_count, post_owner_id, post_online_code)
 VALUE (26, '2002-05-31 23:59:59', '2002-05-31 23:59:59', '팀원 모집 합니다 모집한디디ㅏ', '2022-05-31 23:59:59', 'https://budi.s3.ap-northeast-2.amazonaws.com/post_image/product-image1.png', 10, 1, '용인시 수지구 죽전동', '2021-11-11 23:59:59', '제목씁니다 팀원 모집 ㅇㅋ?', 12, 100, 8);
 
 
 
 ## recruiting_position 더미 데이터
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1000, 3, 1, 3, 11, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1001, 4, 2, 4, 11, 1);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1002, 5, 1, 5, 11, 1);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1003, 19, 2, 2, 12, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1004, 18, 4, 4, 12, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1005, 17, 2, 2, 13, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1006, 16, 4, 4, 13, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1007, 20, 2, 2, 14, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1008, 19, 4, 4, 14, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1009, 18, 2, 2, 15, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1010, 17, 4, 4, 15, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1011, 16, 2, 2, 16, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1012, 20, 4, 4, 16, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1013, 19, 2, 2, 17, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1014, 18, 4, 4, 17, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1015, 17, 2, 2, 18, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1016, 16, 4, 4, 18, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1017, 20, 2, 2, 19, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1018, 19, 4, 4, 19, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1019, 18, 2, 2, 20, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1020, 17, 4, 4, 20, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1021, 16, 2, 2, 21, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1022, 18, 4, 4, 21, 2);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1023, 15, 2, 2, 22, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1024, 14, 4, 4, 22, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1025, 13, 2, 2, 23, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1026, 12, 4, 4, 23, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1027, 11, 2, 2, 24, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1028, 15, 4, 4, 24, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1029, 14, 2, 2, 25, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1030, 13, 4, 4, 25, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1031, 12, 2, 2, 26, 3);
 
-INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_root_position_code)
+INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1032, 11, 4, 4, 26, 3);
+
