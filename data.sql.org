@@ -1,7 +1,4 @@
-## 수정반영: 2021.11.23 16:42
-
-## 임시 데이터 -> memberId : 100 / postId : 11 ~ 26 / recruiting_position_id : 1000 ~ 1032
-
+## 수정반영: 2021.12.03 01:16
 
 INSERT INTO member(
                    member_id,
@@ -15,7 +12,6 @@ INSERT INTO member(
                    member_nick_name,
                    member_position_code,
                    member_profile_image_url,
-                   member_skill_code,
                    member_token
                    )
 VALUE (
@@ -30,9 +26,37 @@ VALUE (
        'nickName1',
       3,
       'https://budi.s3.ap-northeast-2.amazonaws.com/user_profile_image/default-profile.png',
-      4,
       '550e8400-e29b-41d4-a716-446655440000'
+      ),
+     (
+       101,
+       '2020-12-31 23:59:59',
+       '2020-12-31 23:59:59',
+       '제주도 제주시',
+       'test123@budi.com',
+       '안녕하세요 기획자입니다',
+       15,
+       '17-76025468',
+       'nickName2',
+      12,
+      'https://budi.s3.ap-northeast-2.amazonaws.com/user_profile_image/default-profile.png',
+      '550e8400-e29b-41d4-a716-446655441111'
+      ),
+    (
+       102,
+       '2020-12-31 23:59:59',
+       '2020-12-31 23:59:59',
+       '제주도 제주시',
+       'sshhh@budi.com',
+       '안녕하세요 안드로이드 개발자입니다',
+       9,
+       '17-76025469',
+       'nickName3',
+      12,
+      'https://budi.s3.ap-northeast-2.amazonaws.com/user_profile_image/default-profile.png',
+      '550e8400-e29b-41d4-a716-446655442222'
       );
+
 
 #### post 더미 데이터
 
@@ -187,3 +211,11 @@ VALUE (1031, 12, 2, 2, 26, 3);
 INSERT INTO recruiting_position(recruiting_position_id, recruiting_position_position_code, recruiting_position_recruiting_number, recruiting_position_skill_code, recruiting_position_post_id, recruiting_position_root_position_code)
 VALUE (1032, 11, 4, 4, 26, 3);
 
+## 텍스트 리뷰
+
+INSERT INTO text_review_history(text_review_history_id, text_review_history_reviewer_id, text_review_history_target_member_id, text_review_history_post_id, text_review_history_content, text_review_history_title)
+VALUE (5001, 101, 100, 11, '덕분에 많이 배웠네요! 다음에도 같이 했으면 좋겠어요~!', '덕분에 많이 배우고 가요~'),
+    (5002, 101, 100, 11, '덕분에 많이 배웠네요! 다음에도 같이 했으면 좋겠어요~!123', '덕분에 많이 배우고 가요~123'),
+    (5003, 101, 100, 11, '덕분에 많이 배웠네요! 다음에도 같이 했으면 좋겠어요~!1234', '덕분에 많이 배우고 가요~1234'),
+    (5004, 101, 100, 12, '덕분에 많이 배웠네요! 다음에도 같이 했으면 좋겠어요~!!!!!', '덕분에 많이 배우고 가요~!!'),
+    (5005, 101, 100, 12, '덕분에 많이 배웠네요! 다음에도 같이 했으면 좋겠어요~!!!!', '덕분에 많이 배우고 가요~!!');
