@@ -1,4 +1,4 @@
-# Welcome to the iOS-Team-2-Backend wiki!
+# BUDI - Backend Wiki
 
 ## API document
 - [Swagger](http://3.37.75.75:8080/swagger-ui/index.html#/)
