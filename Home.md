@@ -6,6 +6,7 @@
 
 ## Value Code
 - [Position/Skill Code](./position_and_skill)
+- [BaseBosition](./baseposition)
 
 ## Convetion
 - [Convention](./convention)
