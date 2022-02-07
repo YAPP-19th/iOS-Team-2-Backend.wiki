@@ -3,6 +3,7 @@
 ## API document
 - [Swagger](http://3.37.75.75:8080/swagger-ui/index.html#/)
 - [응답코드](./응답코드)
+- [property file](./property-file)
 
 ## Value Code
 - [Position/Skill Code](./position_and_skill)
